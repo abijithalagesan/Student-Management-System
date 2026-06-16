@@ -1,2 +1,28 @@
-# Student-Management-System
-Student Management System developed in Java with CRUD operations, OOP principles, and a menu-driven console interface.
+# Student Management System
+
+## Intern Details
+
+Name: Abijith A
+Intern ID: CITS4993
+
+## Features
+
+- Add Student
+- View All Students
+- Search Student by ID
+- Update Student Details
+- Delete Student
+
+## Technologies Used
+
+- Java
+- OOP
+- ArrayList
+- Scanner
+
+## How to Run
+
+```sh
+javac *.java
+java Main
+```
